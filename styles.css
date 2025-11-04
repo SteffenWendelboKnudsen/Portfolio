@@ -59,7 +59,7 @@ header {
     display: block;
   }
 
-  .nav-links {
+.nav-links {
     display: none;
     flex-direction: column;
     background: #333;
@@ -70,7 +70,7 @@ header {
     border-radius: 5px;
   }
 
-  .nav-links.show {
+.nav-links.show {
     display: flex;
   }
 }
@@ -90,6 +90,12 @@ h1 {
   align-items: center;
   margin: 20px;
   gap: 40px;
+}
+.text2 {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  flex-basis: 45%;
 }
 .text p {
   margin: 0 15px;
@@ -129,4 +135,9 @@ h1 {
 }
 .active {
   text-decoration: underline;
+}
+.picture1 {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
 }
